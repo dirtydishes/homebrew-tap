@@ -1,26 +1,26 @@
 class GhForgejoShim < Formula
   desc "GitHub CLI compatibility shim for Forgejo repositories"
   homepage "https://github.com/dirtydishes/gh-forgejo-shim"
-  version "0.7.3"
+  version "0.7.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/dirtydishes/gh-forgejo-shim/releases/download/v#{version}/gh-forgejo-shim-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "de890420bb2635ed1128b715c05205158bbc87283a0689e14a7d5938c828377e"
+      sha256 "232862a8928f3cb0ad114a7ca05efc8eef114d56d60e6f260b309b81222a6a7f"
     else
       url "https://github.com/dirtydishes/gh-forgejo-shim/releases/download/v#{version}/gh-forgejo-shim-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "c82d4ba4a3e950198192b672fb4d2c08930cedebeecdffc9f2aed6871c1d7018"
+      sha256 "598c2532b5d36971c060d016103a1b0045c1a0d2cd8d0f526aa7dcbecd626f71"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/dirtydishes/gh-forgejo-shim/releases/download/v#{version}/gh-forgejo-shim-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fc6853e40bed82fa02829e86cf52c99db3520a8d505ff5f93680426d68d3779a"
+      sha256 "4e86f6f1396fd4025088391d91a173cbeaba62062d6bcbd89482a35ffb064a22"
     else
       url "https://github.com/dirtydishes/gh-forgejo-shim/releases/download/v#{version}/gh-forgejo-shim-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "253f19970e59fa4b71146a4c0ab75a06e366dec04fb17097408b075bcd4db32e"
+      sha256 "c4fd2a69feaa9aeb6b65eddc0922eb4515adcf5a1c1bba51a42407b1840dd98c"
     end
   end
 
